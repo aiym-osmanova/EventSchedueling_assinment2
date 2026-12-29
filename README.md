@@ -1,33 +1,33 @@
 # Event Scheduling
 
-Консольное Java-приложение для планирования онлайн- и офлайн-мероприятий.
+A Java console application for scheduling online and offline events.
 
-## Возможности
-- Создание организаторов и участников
-- Создание онлайн- и офлайн-событий с датой, временем и лимитом участников
-- Хранение событий в EventManager
-- Вывод информации о событиях в консоль
-- Сравнение участников по email (equals и hashCode)
+## Features
+- Create organizers and participants
+- Create online and offline events with a date, time and participant limit
+- Store events in EventManager
+- Print event details to the console
+- Compare participants by email (equals and hashCode)
 
-## Структура проекта
-| Класс | Назначение |
+## Project Structure
+| Class | Description |
 |---|---|
-| `Main` | Точка входа, демонстрация работы программы |
-| `Person` | Базовый класс для людей |
-| `Organizer` | Организатор события |
-| `Participant` | Участник события |
-| `Event` | Базовый класс события |
-| `OnlineEvent` | Онлайн-событие |
-| `OfflineEvent` | Офлайн-событие |
-| `EventManager` | Управление списком событий |
+| `Main` | Entry point, demonstrates how the program works |
+| `Person` | Base class for people |
+| `Organizer` | Event organizer |
+| `Participant` | Event participant |
+| `Event` | Base class for events |
+| `OnlineEvent` | Online event |
+| `OfflineEvent` | Offline event |
+| `EventManager` | Manages the list of events |
 
-## Принципы ООП
-- **Наследование:** `OnlineEvent` и `OfflineEvent` расширяют `Event`
+## OOP Principles
+- **Inheritance:** `OnlineEvent` and `OfflineEvent` extend `Event`
 
-## Как запустить
-1. Клонировать репозиторий.
-2. Открыть проект в IntelliJ IDEA.
-3. Запустить `src/Main.java`.
+## How to Run
+1. Clone the repository.
+2. Open the project in IntelliJ IDEA.
+3. Run `src/Main.java`.
 
-## Автор
+## Author
 Aiym Osmanova
