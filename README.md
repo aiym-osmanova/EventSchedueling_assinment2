@@ -10,7 +10,7 @@ A Java console application for scheduling online and offline events.
 - Compare participants by email (equals and hashCode)
 
 ## Project Structure
-| Class | Description |
+| Class | Description |  
 |---|---|
 | `Main` | Entry point, demonstrates how the program works |
 | `Person` | Base class for people |
